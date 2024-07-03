@@ -123,7 +123,7 @@ def caller_address(  # noqa: D103
 
 
 @pytest.fixture
-def memory_expansion_address(pre: Alloc, callee_bytecode: bytes) -> Address:  # noqa: D103
+def memory_expansion_address(pre: Alloc, callee_bytecode: Bytecode) -> Address:  # noqa: D103
     return pre.deploy_contract(code=callee_bytecode)
 
 
